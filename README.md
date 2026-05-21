@@ -114,7 +114,7 @@ Using a pre-trained backbone enables:
 - Callbacks:
   - Early stopping
 
-## Evaluation and Results
+## Evaluation
 For both models, training and validation curves are plotted for:
 - Gender classification loss
 - Gender classification accuracy
@@ -127,6 +127,15 @@ These learning curves are used to:
 - Compare stability and performance between models
 
 Overall, the pre-trained VGG16 model demonstrates faster convergence and improved generalisation, while the custom CNN provides insight into end-to-end model design.
+
+## Results
+
+| Model | Gender accuracy (val) | Age MAE (val) |
+|---|---|---|
+| Model A — Custom CNN (built from scratch) | 86.0% | 6.88 years |
+| Model B — Fine-tuned VGG16 | 90.1% | 5.96 years |
+
+Trained on 5,000 images from the UTKFace dataset. Model B outperforms by ~4% on gender accuracy and ~1 year on age MAE, though Model A shows more stable training curves and less overfitting.
 
 ## Saved Models
 Trained models are saved to Google Drive for reuse and evaluation:
