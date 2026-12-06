@@ -124,11 +124,11 @@ uv add <package-name>
 uv remove <package-name>
 ```
 
-Launch Jupyter Notebook:
+<!-- Launch Jupyter Notebook:
 
 ```bash
 uv run jupyter notebook
-```
+``` -->
 
 The dataset must be downloaded separately, and the local dataset and model paths must be configured before executing the notebooks.
 
